@@ -1,5 +1,20 @@
 # Changelog
 
+## [4.24.0](https://github.com/rolehippie/kubetools/compare/v4.23.2...v4.24.0) (2026-12-07)
+
+* automated readme update [skip ci] ([3924b0a](https://github.com/rolehippie/kubetools/commit/3924b0a5b9eb2a01bbd2f5536e1f971ce342a22b))
+* automated readme update [skip ci] ([719c69f](https://github.com/rolehippie/kubetools/commit/719c69f64f175d562647c4307538c49032cc7ae0))
+
+### Features
+
+* extend arch detection list to all available values ([5d29ce7](https://github.com/rolehippie/kubetools/commit/5d29ce7463d4072bf6b983822757cc72043adc6f))
+
+### Dependencies
+
+* **minor:** update dependency derailed/k9s to v0.60.0 ([#370](https://github.com/rolehippie/kubetools/issues/370)) ([f975a91](https://github.com/rolehippie/kubetools/commit/f975a91935e1848df6df749ea8df6cf21d7326b2))
+* **mise:** update dependency prek to v0.6.1 ([#371](https://github.com/rolehippie/kubetools/issues/371)) ([a09cd63](https://github.com/rolehippie/kubetools/commit/a09cd63c54a0c47fadcbb3b449f44c89f51e5c27))
+* **patch:** update version prefix ([#369](https://github.com/rolehippie/kubetools/issues/369)) ([33e6bfd](https://github.com/rolehippie/kubetools/commit/33e6bfd5e750c11cb33449af7f5f562e49376f86))
+
 ## [4.23.2](https://github.com/rolehippie/kubetools/compare/v4.23.1...v4.23.2) (2026-11-30)
 
 * automated readme update [skip ci] ([0982424](https://github.com/rolehippie/kubetools/commit/098242479a355e159359457bbf372a98e4e4c94f))
