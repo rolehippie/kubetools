@@ -136,7 +136,7 @@ Version of clusterctl to install
 #### Default value
 
 ```YAML
-kubetools_clusterctl_version: 1.14.4
+kubetools_clusterctl_version: 1.15.0
 ```
 
 ### kubetools_flux_arch
