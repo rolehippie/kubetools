@@ -17,7 +17,7 @@ kubetools_clusterctl_enabled: true
 
 # @var kubetools_clusterctl_version:description: Version of clusterctl to install
 # renovate: datasource=github-releases depName=kubernetes-sigs/cluster-api
-kubetools_clusterctl_version: 1.14.4
+kubetools_clusterctl_version: 1.15.0
 
 # @var kubetools_clusterctl_arch:description: Architecture for clusterctl
 kubetools_clusterctl_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64le'}.get(ansible_facts['architecture'], 'amd64') }}"
