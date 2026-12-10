@@ -4,7 +4,7 @@ kubetools_argocd_enabled: true
 
 # @var kubetools_argocd_version:description: Version of argocd to install
 # renovate: datasource=github-releases depName=argoproj/argo-cd
-kubetools_argocd_version: 3.6.4
+kubetools_argocd_version: 3.6.6
 
 # @var kubetools_argocd_arch:description: Architecture for argocd
 kubetools_argocd_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64le', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
